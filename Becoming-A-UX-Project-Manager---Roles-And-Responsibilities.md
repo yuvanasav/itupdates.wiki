@@ -49,4 +49,4 @@ Effective project management reassures the businesses that defined actions and o
 It is important to emphasize on UX project management from the inception of a digital effort as it helps to incorporate customer expectations right from the beginning. A defined project plan certainly gives a greater level of assurance and substance. 
 
 Successful UX can only be achieved when there is a well-defined project plan to facilitate the process.
-Related post : https://www.springpeople.com/blog/what-is-ux-design-and-its-benefits/
+
